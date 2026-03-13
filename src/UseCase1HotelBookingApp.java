@@ -6,7 +6,7 @@
  * execution and prints a welcome message to the console.
  *
  * @author Student
- * @version 1.0
+ * @version 1.1
  */
 
 public class UseCase1HotelBookingApp {
